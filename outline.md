@@ -18,11 +18,6 @@
 * 
 
 
-===Assignment Completion===
-
-
-
-
 ==In class code examples==
 
 To access the code from class, you can either:
