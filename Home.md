@@ -9,4 +9,4 @@
 * [[Assignment 1]]
 
 ==Notes==
-* [[subject notes https://www.gitbook.com/book/cathyatseneca/3d-modelling-for-programmers ]]
+* [subject notes](https://www.gitbook.com/book/cathyatseneca/3d-modelling-for-programmers)
