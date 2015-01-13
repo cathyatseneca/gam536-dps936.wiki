@@ -6,7 +6,11 @@ In this lab, you will learn:
 * how the transformations affect selected subobjects
 * work with extrusions
 
-The goal in this lab is to create the following model:
+Requirements:
+
+* Create the plane model by following the detailed instructions described below:
+
+* Using the same process come up with a way to create the following teddy bear model
 
 
 
