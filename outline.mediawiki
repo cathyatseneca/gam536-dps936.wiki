@@ -13,11 +13,14 @@
 
 
 ==Evaluation==
-* 
-* 
-* 
+* Assignments 60%
+* Labs 20%
+* Final Exam 20%
 
 ==Time Line==
+
+
+
 ==In class code examples==
 
 To access the code from class, you can either:
