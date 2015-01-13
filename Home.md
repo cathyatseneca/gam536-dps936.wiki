@@ -6,7 +6,7 @@
 * [[Lab 2]]
 
 ==Assignments==
-*[[Assignment 1]]
+* [[Assignment 1]]
 
 ==Notes==
-*[[]]
+* [[notes]]
