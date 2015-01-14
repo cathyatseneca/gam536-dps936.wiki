@@ -6,11 +6,11 @@ Here is the scene that you will recreate:
 
 The castle is centred at the origin.
 
-The main building is a box, 60 units in length and width, 30 units tall
-The tower at each corner is 60 units tall, 10 units radius.  Towers are positioned so that they are centred at the corner of the main building
-The roof of each tower is 15 units tall, 15 units radius
-The drawbridge is a box, 30 units length, 15 units width, 3.5 units tall, rotated at 45 degrees
-The land is a plane that is 150 units by 150units, centred at origin
+* The main building is a box, 60 units in length and width, 30 units tall
+* The tower at each corner is 60 units tall, 10 units radius.  Towers are positioned so that they are centred at the corner of the main building
+* The roof of each tower is 15 units tall, 15 units radius
+* The drawbridge is a box, 30 units length, 15 units width, 3.5 units tall, rotated at 45 degrees
+* The land is a plane that is 150 units by 150units, centred at origin
 
 The other parameters such as number of sides and number of segments can be gleaned by looking at the image in the orthographic viewports.
 
