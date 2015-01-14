@@ -1,3 +1,4 @@
+![](http://scs.senecac.on.ca/~catherine.leung/subject/3d/labs/lab1.png)
 * object construction
     * All the basic objects (box, sphere, cone, ...)
 * all transforms (move, scale, rotate)
