@@ -19,6 +19,9 @@
 
 ==Time Line==
 
+* Week 1: Introduction and intro to max UI
+* Week 2: Sub-object editing
+* Week 3: 
 
 
 ==In class code examples==
