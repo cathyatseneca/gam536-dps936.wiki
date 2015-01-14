@@ -1,12 +1,12 @@
-## Course Docs
+### Course Docs
 * **outline**
 
-## Labs
+### Labs
 * **Lab 1**
 * **Lab 2**
 
-## Assignments
+### Assignments
 * **Assignment**
 
-## Note
+### Note
 * [subject notes](https://www.gitbook.com/book/cathyatseneca/3d-modelling-for-programmers)
