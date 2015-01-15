@@ -23,3 +23,15 @@ We will create the following naval turret in this tutorial:
 ***
 #### Chamfer the selected edges such that the resultant edges lie on the two inside grid lines (ie +10 and -10)
 ![](https://475cac70d98bb7407a2974b700b0954356eb72cf.googledrive.com/host/0B9uYZjwhfi-xWEx6UnpHVFVUVGs/4.PNG)
+
+***
+#### Chamfer again with the currently selected edges to create two wide stripes resembling the following:
+![](https://475cac70d98bb7407a2974b700b0954356eb72cf.googledrive.com/host/0B9uYZjwhfi-xWEx6UnpHVFVUVGs/5.PNG)
+
+***
+#### Select the newly created front faces of each stripe and use the slice plane to create a relatively low horizontal edge in each face
+![](https://475cac70d98bb7407a2974b700b0954356eb72cf.googledrive.com/host/0B9uYZjwhfi-xWEx6UnpHVFVUVGs/6.PNG)
+
+***
+#### Use a similar procedure to create an edge near the back of the top faces of each stripe
+![](https://475cac70d98bb7407a2974b700b0954356eb72cf.googledrive.com/host/0B9uYZjwhfi-xWEx6UnpHVFVUVGs/7.PNG)
