@@ -16,7 +16,8 @@ Requirements:
 
 * Using the same process come up with a way to create the following teddy bear model
 
-If you'd like a step by step of a more advanced model, try the following *basic* naval turret tutorial:
+***
+If you'd like to follow along to see how a more advanced model can be created, try the following *basic* naval turret tutorial:
 
 * [[Naval Turret Tutorial|Naval-Turret-Tutorial]]
 
