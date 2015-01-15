@@ -1,12 +1,12 @@
 ### Course Docs
-* **outline**
+* [[Outline|Outline]]
 
 ### Labs
-* **Lab 1**
-* **Lab 2**
+* [[Lab 1|Lab-1]]
+* [[Lab 2|Lab-2]]
 
 ### Assignments
-* **Assignment**
+* Assignment
 
 ### Note
-* [subject notes](https://www.gitbook.com/book/cathyatseneca/3d-modelling-for-programmers)
+* [Subject Notes](https://www.gitbook.com/book/cathyatseneca/3d-modelling-for-programmers)
