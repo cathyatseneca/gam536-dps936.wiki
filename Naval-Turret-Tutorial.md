@@ -74,3 +74,45 @@ We will create the following naval turret in this tutorial:
 
 ***
 #### You now have a very basic turret! Let's adjust it a bit to make it look better.
+#### Switch to the move tool, switch to vertex selection, and switch the coordinate system to view, then select the front vertices of the cannons and bring them up a bit to level out the cannons
+![](https://475cac70d98bb7407a2974b700b0954356eb72cf.googledrive.com/host/0B9uYZjwhfi-xWEx6UnpHVFVUVGs/17.PNG)
+
+***
+#### Select the front bottom vertices of the little slopes underneath each cannon, pull them up and out a little bit
+![](https://475cac70d98bb7407a2974b700b0954356eb72cf.googledrive.com/host/0B9uYZjwhfi-xWEx6UnpHVFVUVGs/18.PNG)
+
+***
+#### Select the top vertices of each cannon's enclosure edge and pull them back and down a little to create a sloped look
+![](https://475cac70d98bb7407a2974b700b0954356eb72cf.googledrive.com/host/0B9uYZjwhfi-xWEx6UnpHVFVUVGs/19.PNG)
+
+***
+#### Grab the back top vertices of the turret's enclosure and pull them down and in a little bit to pronounce the sloped look
+![](https://475cac70d98bb7407a2974b700b0954356eb72cf.googledrive.com/host/0B9uYZjwhfi-xWEx6UnpHVFVUVGs/20.PNG)
+
+***
+#### Grab the top half of the entire object and bring it down to create a low-styled turret
+![](https://475cac70d98bb7407a2974b700b0954356eb72cf.googledrive.com/host/0B9uYZjwhfi-xWEx6UnpHVFVUVGs/21.PNG)
+
+***
+#### Grab the back half of the entire object and pull it back to create a longer housing for each turret
+![](https://475cac70d98bb7407a2974b700b0954356eb72cf.googledrive.com/host/0B9uYZjwhfi-xWEx6UnpHVFVUVGs/22.PNG)
+
+***
+#### Grab the top half of each cannon and its housing and bring it down to give the cannons a lower profile
+![](https://475cac70d98bb7407a2974b700b0954356eb72cf.googledrive.com/host/0B9uYZjwhfi-xWEx6UnpHVFVUVGs/23.PNG)
+
+***
+#### Switch to edge mode and select the surrounding edges
+![](https://475cac70d98bb7407a2974b700b0954356eb72cf.googledrive.com/host/0B9uYZjwhfi-xWEx6UnpHVFVUVGs/24.PNG)
+
+***
+#### Use the move tool to bring the selected edges down a bit to make the edges less boxy
+![](https://475cac70d98bb7407a2974b700b0954356eb72cf.googledrive.com/host/0B9uYZjwhfi-xWEx6UnpHVFVUVGs/25.PNG)
+
+***
+#### While in edge mode, use the edge create tool to create 3 edges as shown to deal with triangulation issues
+![](https://475cac70d98bb7407a2974b700b0954356eb72cf.googledrive.com/host/0B9uYZjwhfi-xWEx6UnpHVFVUVGs/26.PNG)
+
+***
+#### And there we are! The completed naval turret.
+![](https://475cac70d98bb7407a2974b700b0954356eb72cf.googledrive.com/host/0B9uYZjwhfi-xWEx6UnpHVFVUVGs/reference.PNG)
