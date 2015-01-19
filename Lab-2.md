@@ -54,7 +54,7 @@ Use these images as a guide towards the final product while you follow the steps
 21. Marvel at your completed plane! ![](https://94c3b52bf749d53ff7efc0fadbf20ca879f85402.googledrive.com/host/0B9uYZjwhfi-xc3djT0R3WXpLSk0/21.PNG)
 
 #### Independent Part
-* Using the same process come up with a way to create the following teddy bear model
+* Using the same process come up with a way to create the following **"teddy bear"** model ![](https://94c3b52bf749d53ff7efc0fadbf20ca879f85402.googledrive.com/host/0B9uYZjwhfi-xc3djT0R3WXpLSk0/bear_front.PNG)![](https://94c3b52bf749d53ff7efc0fadbf20ca879f85402.googledrive.com/host/0B9uYZjwhfi-xc3djT0R3WXpLSk0/bear_back.PNG)
 
 ***
 #### Naval Turret Bonus
@@ -63,6 +63,3 @@ Use these images as a guide towards the final product while you follow the steps
 If you'd like to follow along to see how a more advanced model can be created, try the following *basic* naval turret tutorial:
 
 * [[Naval Turret Tutorial|Naval-Turret-Tutorial]]
-
-
-
