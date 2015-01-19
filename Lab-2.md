@@ -30,7 +30,7 @@ In the above image, the colours indicate the following (zoom in for a better loo
 Use these images as a guide towards the final product while you follow the steps below to achieve this plane:
 
 #### Steps Part
-1. Create a 20x20x20 box and center it (bottom face aligned with z=0) ![](https://94c3b52bf749d53ff7efc0fadbf20ca879f85402.googledrive.com/host/0B9uYZjwhfi-xc3djT0R3WXpLSk0/1.PNG)
+1. Create a 20x20x20 box and center it (bottom face aligned with z=0) then convert it to an editable poly ![](https://94c3b52bf749d53ff7efc0fadbf20ca879f85402.googledrive.com/host/0B9uYZjwhfi-xc3djT0R3WXpLSk0/1.PNG)
 2. Select the front face (the face in the X positive) and extrude it by 20 units ![](https://94c3b52bf749d53ff7efc0fadbf20ca879f85402.googledrive.com/host/0B9uYZjwhfi-xc3djT0R3WXpLSk0/2.PNG)
 3. Extrude again by another 20 units ![](https://94c3b52bf749d53ff7efc0fadbf20ca879f85402.googledrive.com/host/0B9uYZjwhfi-xc3djT0R3WXpLSk0/3.PNG)
 4. Bevel now by 10 units with a bevel reduce of -2.5 ![](https://94c3b52bf749d53ff7efc0fadbf20ca879f85402.googledrive.com/host/0B9uYZjwhfi-xc3djT0R3WXpLSk0/4.PNG)
