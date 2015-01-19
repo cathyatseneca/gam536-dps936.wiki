@@ -4,6 +4,7 @@
 ### Labs
 * [[Lab 1|Lab-1]]
 * [[Lab 2|Lab-2]]
+* [[Lab 3|Lab-3]]
 
 ### Assignments
 * Assignment
