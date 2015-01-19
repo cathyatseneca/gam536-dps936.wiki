@@ -56,6 +56,11 @@ Use these images as a guide towards the final product while you follow the steps
 #### Independent Part
 * Using the same process come up with a way to create the following **"teddy bear"** model ![](https://94c3b52bf749d53ff7efc0fadbf20ca879f85402.googledrive.com/host/0B9uYZjwhfi-xc3djT0R3WXpLSk0/bear_front.PNG)![](https://94c3b52bf749d53ff7efc0fadbf20ca879f85402.googledrive.com/host/0B9uYZjwhfi-xc3djT0R3WXpLSk0/bear_back.PNG)
 
+**Notes:**
+
+* The paws were made larger using a 150% scale
+* The inset eyes were done using a negative bevel with the bevel mode set to 'polygon'
+
 ***
 #### Naval Turret Bonus
 **You don't have to do this part if you don't want to!**
