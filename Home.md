@@ -7,7 +7,7 @@
 * [[Lab 3|Lab-3]]
 
 ### Assignments
-* Assignment
+* [[Assignment 1|A-1]]
 
 ### Note
 * [Subject Notes](https://www.gitbook.com/book/cathyatseneca/3d-modelling-for-programmers)
