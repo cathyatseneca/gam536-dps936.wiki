@@ -6,6 +6,9 @@
 * [[Lab 2|Lab-2]]
 * [[Lab 3|Lab-3]]
 
+### Not Labs
+* [[not Lab 1|not-lab-1]]
+
 ### Assignments
 * [[Assignment 1|A-1]]
 
