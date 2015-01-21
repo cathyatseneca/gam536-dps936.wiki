@@ -5,7 +5,7 @@ http://fc08.deviantart.net/fs71/f/2013/315/b/c/wooden_cart_by_ahmadturk-d6tvm7s.
 
 ### Step 1: Break down the model
 
-If you attempt to make the model from just one cube through sub-object editing, you will actually end up with a higher poly count than expected.  Instead, you should think about how the entire object can be broken up into different pieces, model each piece separately and then attach everything together into one whole object.
+If you attempt to make the model from just one cube through sub-object editing, you will actually end up with a higher poly count than expected.  Instead, you should think about how the entire object can be broken up into different pieces, model each piece separately and then attach everything together into one whole object.  It will also make your work less overwhelming as you can break it down and work on it separately.
 
 From the image above, we can break this down into pieces (apologies if I use the wrong terms for wagon parts):
  
