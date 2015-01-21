@@ -10,7 +10,7 @@
 
 ==Subject notes==
 
-
+[[http://cathyatseneca.gitbooks.io/3d-modelling-for-programmers/ subject notes]]
 
 ==Evaluation==
 * Assignments 60%
