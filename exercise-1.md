@@ -9,10 +9,70 @@ Identify the basic shapes of different parts.  If you attempt to make the model 
 
 From the image above, we can break this down into pieces (apologies if I use the wrong terms for wagon parts):
  
-* wagon floor
-* wagon back
 * wagon handles
   * wagon handle
   * hooks on handle
   * wagon handle attachment crossbeam
-* wagon base structure
+* wagon wheels
+  * wheel (round part)
+  * spokes
+  * axle
+  * axle cap
+  * fender
+    * fender pegs
+* wagon base(under part)
+  * sides, side support (wooden), 
+  * railing
+  * railig support (iron)
+* wagon seat
+  * bench
+  * back rest
+  * supports
+* main body
+  * floor
+  * back
+  * front (wooden piece)
+  * railing (arc)
+  * railing bars
+
+Think about drawing the model as the same process as preparing parts to build the model.
+
+### Step 2 identify the best basic shape for each part.
+
+* wagon handles
+  * wagon handle  - box
+  * hooks on handle
+  * wagon handle attachment crossbeam
+* wagon wheels
+  * wheel (round part)
+  * spokes
+  * axle
+  * axle cap
+  * fender
+    * fender pegs
+* wagon base(under part)
+  * sides, side support (wooden), 
+  * railing
+  * railig support (iron)
+* wagon seat
+  * bench
+  * back rest
+  * supports
+* main body
+  * floor
+  * back
+  * front (wooden piece)
+  * railing (arc)
+  * railing bars
+
+### build each piece individually
+
+Based on each piece as identified above, build out your model.  Clone duplicates to avoid duplication of work.
+
+### Attach together
+
+Once pieces are completed, attach them together to form a whole model
+
+### Reduce triangles
+
+Remove any unseen triangles.  For example, the front of the wagon began as a box.  The bottom of the box will always sit on the body of the wagon and thus, the triangles of that piece will never be seen so they can be safely removed.  You do have to consider whether or not the model will ever be animated.  If you never plan to animate your model for example, the bottom of the wheel touching the floor will never be seen.  However, if you do plan to animate it then those polygons can be rotated into view during animation so you need to be careful about what to remove.
