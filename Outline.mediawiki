@@ -14,7 +14,7 @@
 
 ==Evaluation==
 * Assignments 60%
-* Labs 20%
+* Labs (checked in class, must be checked by date on lab) 20%
 * Final Exam 20%
 
 ==Time Line==
