@@ -21,7 +21,7 @@ From the image above, we can break this down into pieces (apologies if I use the
   * fender
     * fender pegs
 * wagon base(under part)
-  * sides, side support (wooden), 
+  * sides, side support (wooden)
   * railing
   * railig support (iron)
 * wagon seat
