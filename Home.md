@@ -8,6 +8,7 @@
 
 ### Exercises
 * [[Composition Exercise|exercise-1]]
+* http://www.kronoskaf.com/syw/images/7/7f/French_8-pdr_field_cannon_M1732.jpg
 
 ### Assignments
 * [[Assignment 1|A-1]]
