@@ -10,4 +10,4 @@ For convenience, this is a 3DS Max 2013 file: [Lab4_2013.max](https://e6f97e63c0
     * Ensuring that the overall shape is preserved while removing *unnecessary* detail
     * Fixing triangulation errors, if any
 
-Once the criteria above has been met, all objects must be attached into a single object. Once this is done, the object should be unwrapped.
+Once the criteria above has been met, all objects must be attached into a single object.
