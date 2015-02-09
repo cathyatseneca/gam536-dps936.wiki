@@ -25,6 +25,8 @@ To start off
 * drag the unwrap help image onto your model
 * apply a uvw unwrap modifier to your model
 
+You will now get something like this:
 
+![uvunwrap modifier applied](https://scs.senecac.on.ca/~catherine.leung/uvediting1.png)
 
 
