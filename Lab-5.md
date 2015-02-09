@@ -29,4 +29,19 @@ You will now get something like this:
 
 ![uvunwrap modifier applied](https://scs.senecac.on.ca/~catherine.leung/uvediting1.png)
 
+### Setting up the unwrap work space
+
+The unwrap process involves unwrapping individual pieces to ensure that the texture is properly oriented (this is relative to other things it is attached to) and not stretched.  To do this, you will be repeatedly:
+
+* selecting an object (or faces) 
+* unwrapping the object to ensure it is properly attached together and not stretched
+
+To facilitate this, you should set up your workspace so that you know which object has been fixed and which ones still need work.  Suggestion is to do the following:
+
+* Open the unwrap editor
+* marquee select all objects and put them to the left of the square area
+* When you work on an object put it in the square and ensure that the texture looks good
+* move it to the right of the square area when done.
+
+![uvunwrap modifier applied](https://scs.senecac.on.ca/~catherine.leung/uvediting2.png)
 
