@@ -15,7 +15,15 @@ For this lab you will need the following files:
 * [[https://scs.senecac.on.ca/~catherine.leung/stationplatformreduced.max]]
 * https://scs.senecac.on.ca/~catherine.leung/unwraphelper.jpg
 
-The first is a triangle reduced 3D model you are going to unwrap.  The second is an image that will help you see if your texture is stretched.
+The first is a triangle reduced 3D model you are going to unwrap.  The second is an image that will help you see if your texture is stretched and the orientation of your applied texture.
+
+### UVW Unwrap modifier
+
+To start off
+
+* convert the model into an editable mesh
+* drag the unwrap help image onto your model
+* apply a uvw unwrap modifier to your model
 
 
 
