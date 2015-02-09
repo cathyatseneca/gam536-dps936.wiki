@@ -13,6 +13,6 @@ We can then take the image and scale it to the power of 2 size it needs to be.
 For this lab you will need the following files:
 
 * [[https://scs.senecac.on.ca/~catherine.leung/stationplatformreduced.max]]
-* [[https://matrix.senecac.on.ca:8443/wiki/gam667/index.php/File:Unwrap_helper.jpg]]
+* [[https://scs.senecac.on.ca/~catherine.leung/unwraphelper.jpg]]
 
 
