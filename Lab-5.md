@@ -50,3 +50,10 @@ To facilitate this, you should set up your workspace so that you know which obje
 * select the faces of an object
 * apply the basic projection that best match that object (cylinder, box etc)
 * adjust vertices and edgest to prevent stretching
+
+### organize stamp
+
+* place all the pieces back inside the square area.
+* objects that are the same can occupy the same space
+* objects that are different must not be on top of each other.
+* faces with details like writing need a lot more space than faces without even if they are smaller.  For example the train platform is huge compared to a sign... but the sign will have more details and so it will need more space.
