@@ -5,6 +5,7 @@
 * [[Lab 1|Lab-1]]
 * [[Lab 2|Lab-2]]
 * [[Lab 3|Lab-3]]
+* [[Lab 4|Lab-4]]
 
 ### Exercises
 * [[Composition Exercise|exercise-1]]
