@@ -45,3 +45,8 @@ To facilitate this, you should set up your workspace so that you know which obje
 
 ![uvunwrap modifier applied](https://scs.senecac.on.ca/~catherine.leung/uvediting2.png)
 
+### To fix an object
+
+* select the faces of an object
+* apply the basic projection that best match that object (cylinder, box etc)
+* adjust vertices and edgest to prevent stretching
