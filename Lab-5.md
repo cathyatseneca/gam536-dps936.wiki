@@ -13,6 +13,10 @@ We can then take the image and scale it to the power of 2 size it needs to be.
 For this lab you will need the following files:
 
 * [[https://scs.senecac.on.ca/~catherine.leung/stationplatformreduced.max]]
-* [[https://scs.senecac.on.ca/~catherine.leung/unwraphelper.jpg]]
+* https://scs.senecac.on.ca/~catherine.leung/unwraphelper.jpg
+
+The first is a triangle reduced 3D model you are going to unwrap.  The second is an image that will help you see if your texture is stretched.
+
+
 
 
