@@ -27,3 +27,12 @@ Before we start, we will need to create a material.
 3. Click **Assign material to selection** button in the material editor
 4. Turn on **Show realistic map in viewport** (it can be selected via drop down on **Show shaded map in viewport**)
 ![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/apply_material.png)
+
+### Export Unwrap Template
+1. Open the UV Editor on the station platform object
+2. Open the **Render UVs** dialog by selecting **Tools->Render UVW Template** from inside the editor
+3. Ensure the settings are as you see in the image then click **Render UV Template** 
+![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/uvw_template_1.png)
+4. From the rendered image, click the **Save** button
+5. Set the image type to **png** and find a suitable place to save this image; in the same folder as the max file would be preferred
+6. In the PNG save settings, set the number of colours to **24 bit** and that **alpha channel** is turned on ![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/uvw_template_2.png)
