@@ -78,3 +78,8 @@ Your model should now look something like this:
 ![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps3.png)
 
 Now, as we update our photoshop document, 3DS max will update letting us know how our texture is looking.
+
+### Creating The Texture
+When applying textures to 3D models, there are many types of textures that could be incorporated. We will be creating a **diffuse** texture; this is the type of texture that simulates how the model should look under non-direct lighting conditions which are the most common. In addition, there are also specular textures, normal map textures, ambient textures, and so on; we will not be developing any of those.
+
+We will most prominently use the base metal texture and occasionally use the trim platform texture in some specialized situations.
