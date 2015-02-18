@@ -57,6 +57,7 @@ We will now open photoshop to create our texture.
     * hg07.png from metal pack 1
     * **Do this for each by:**
         1. Creating new layer
+            * ![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps4.png)
         2. Open respective image in photoshop
         3. Select all (**Ctrl-A**)
         4. Copy (**Ctrl-C**)
@@ -83,3 +84,12 @@ Now, as we update our photoshop document, 3DS max will update letting us know ho
 When applying textures to 3D models, there are many types of textures that could be incorporated. We will be creating a **diffuse** texture; this is the type of texture that simulates how the model should look under non-direct lighting conditions which are the most common. In addition, there are also specular textures, normal map textures, ambient textures, and so on; we will not be developing any of those.
 
 We will most prominently use the base metal texture and occasionally use the trim platform texture in some specialized situations.
+
+The instructions here will show how we handle large text sections and how we handle a more specialized part. You will be responsible for applying this same (or similar) process for the rest of the parts of the model.
+
+### Photoshop Basics
+Photoshop is an incredibly complex program but we will look at some of the absolute basics in this lab. Fundamentally, unlike other image editors that you may have used in the past, photoshop operates on the principle of dividing your image into layers and stacking them on top of each other. By being able to edit each layer individually, the artist is able to achieve a wide variety of effects while maintaining the ability to go back and fine tune their art at a later date. If you are a classically trained painter, a useful analogy would be to think of each of photoshop's layers as a layer of oil when oil painting.
+
+#### Photoshop Interface
+While the interface is modular and can be heavily customized, there are some basics:
+![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps4.png)
