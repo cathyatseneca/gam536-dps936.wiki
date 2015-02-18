@@ -108,3 +108,45 @@ You will need to follow along in-class as most of this is very difficult to expl
 
 And like this after the merge:
 ![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps7.png)
+
+### Sign
+Our first example piece will be the sign. This piece will have a large text portion in the middle, surrounded by a design behind it.
+
+1. Show the uvw template layer to see where we need to work
+2. Use 3ds max to know which section we will need to paint
+    * Do this by opening the uv editor, switching to face mode, and selecting the sign's face
+    * This will cause the face's associated uv to highlight in the editor. We will use this information to inform our choice of where to draw onto the sign
+    * ![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps8.png)
+3. Create a new layer for the sign's text and write some text in it in a colour of your choice
+    * ![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps9.png)
+4. Decorate the background within the sign area
+    * In my case, I created a basic design by creating a text area, selecting the produced text, growing the selection, creating new layers behind the text layer, and alternating colours while expanding the selection for each new layer. Finally, I set the blend mode on the new layers to multiply to let the base metal shine through. The result looks like this:
+    * ![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps10.png)
+5. We should create a frame for our sign to make it more believable
+    * Begin by creating a new layer atop your sign layers
+    * Create a rectangular selection of your sign and fill it with a neutral colour such as beige
+    * Shrink that selection by 10 pixels then delete the new inset shrunk selection
+    * Select the contents of the layer by using **Ctrl-Click Layer**
+    * Select the brush tool and create a dark edge to the inside and outside of your frame
+        * Make sure to set the brush to have a soft edge
+    * The result looks something like this:
+    * ![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps11.png)
+    * We could continue to decorate the sign but now the front is done. Try doing the sides in a similar manner and see what you could come up with.
+
+### Roof
+The roof is the large covering above the platform. We will use two textures to make this piece more interesting.
+
+1. Begin by creating a new layer (referred to as #0) for the roof
+2. Create a rectangular selection around the roof area
+3. Paint this a neutral colour like beige or light blue (or whatever you like! But make it pale-ish)
+4. Copy layer #0 to new layer #1
+5. Scale layer #1 to 75% of its size
+6. Select layer #1
+7. Shrink the selection by 80%
+8. Delete the currently selected area from layer #1
+9. Select the contents of layer #1
+10. Delete these from layer #0
+11. Delete layer #1
+
+This should leave us with something that looks like this:
+![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps12.png)
