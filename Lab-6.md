@@ -64,4 +64,17 @@ We will now open photoshop to create our texture.
         6. Select destination layer in our psd project
         7. Paste (**Ctrl-V**)
     * Should now look like this: ![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps1.png)
-4. 
+4. Save your psd as **stationplatform.psd** alongside your max file
+
+### Preview PSD With Max
+We will now set max to preview our PSD.
+
+1. Open material editor
+2. Select bitmap material (**double click it**)
+3. Set bitmap file to your psd
+4. When the psd choice dialog comes up, select **Collapsed Layers** ![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps2.png)
+
+Your model should now look something like this:
+![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps3.png)
+
+Now, as we update our photoshop document, 3DS max will update letting us know how our texture is looking.
