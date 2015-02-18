@@ -93,3 +93,9 @@ Photoshop is an incredibly complex program but we will look at some of the absol
 #### Photoshop Interface
 While the interface is modular and can be heavily customized, there are some basics:
 ![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps5.png)
+
+* The main menu is used to perform basic file commands (new, open, etc...) and to gain access to to a wide variety of photoshop's more niche tools
+* The main canvas is where you will do all of your drawing and image manipulation
+* The main toolbar is where the various photoshop tools are located. These are used for moving layers, selecting sections of layers, painting onto layers, erasing from layers, using brushes or fills, etc...
+* The layers/channels is where you can create new layers, copy existing layers, delete layers, re-arrange layers, and examine the colour channels currently in the document
+* The document selector is where you could switch between your currently open documents
