@@ -150,3 +150,24 @@ The roof is the large covering above the platform. We will use two textures to m
 
 This should leave us with something that looks like this:
 ![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps12.png)
+
+#### Roof Grate
+Now we modify and place the grate texture underneath the beige we just created.
+
+1. Copy your grate layer
+2. Make it visible
+3. Rearrange it underneath the roof beige
+4. Scale it down to 12.5% on both axes
+5. Make copies of the layer, arrange them in a column, then merge them all
+6. Position the column underneath the beige
+7. Select the contents of the beige layer and delete them from the arranged grate texture
+
+You should end up with something like this:
+![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps13.png)
+
+#### Roof Finish
+Finally, overlay the roof beige with some grunge just like before using a similar brush to last time. You should end up with something like this:
+![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps14.png)
+
+### Lab Submission
+Finish your lab by finishing the texture in a similar manner for the rest of the pieces.
