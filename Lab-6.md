@@ -53,7 +53,15 @@ We will now open photoshop to create our texture.
 2. Create a new photoshop file with dimensions 1024x1024
 3. Import each of the following into its own layer:
     * uvw template
-    * hg07.png from metal pack 1
     * metal1-dif-1024.tga from metal pack 2
-    * Shoul now look like this: ![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps1.png)
+    * hg07.png from metal pack 1
+    * **Do this for each by:**
+        1. Creating new layer
+        2. Open respective image in photoshop
+        3. Select all (**Ctrl-A**)
+        4. Copy (**Ctrl-C**)
+        5. Close image, **NOT PROGRAM!** (**Ctrl-F4**)
+        6. Select destination layer in our psd project
+        7. Paste (**Ctrl-V**)
+    * Should now look like this: ![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps1.png)
 4. 
