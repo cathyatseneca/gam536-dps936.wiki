@@ -35,4 +35,16 @@ Before we start, we will need to create a material.
 ![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/uvw_template_1.png)
 4. From the rendered image, click the **Save** button
 5. Set the image type to **png** and find a suitable place to save this image; in the same folder as the max file would be preferred
-6. In the PNG save settings, set the number of colours to **24 bit** and that **alpha channel** is turned on ![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/uvw_template_2.png)
+6. In the PNG save settings, set the number of colours to **24 bit** and that **alpha channel** is turned on ![](https://https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/uvw_template_2.png
+
+### Get Base Textures
+To create our texture, we will need some base textures to start from.
+
+* Download these two textures from open game art:
+    * http://opengameart.org/content/20-textures-for-metal-texture-creation-sets
+    * http://opengameart.org/content/metal-texture
+    * We will use the metal for the base of everything and we will use the grated metal for the platform trim
+    * I found these by doing a search as follows: ![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/search.png)
+
+### Photoshop
+We will now open photoshop to create our texture.
