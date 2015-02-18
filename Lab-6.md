@@ -99,3 +99,10 @@ While the interface is modular and can be heavily customized, there are some bas
 * The main toolbar is where the various photoshop tools are located. These are used for moving layers, selecting sections of layers, painting onto layers, erasing from layers, using brushes or fills, etc...
 * The layers/channels is where you can create new layers, copy existing layers, delete layers, re-arrange layers, and examine the colour channels currently in the document
 * The document selector is where you could switch between your currently open documents
+
+### Setting Up Base Texture
+You will need to follow along in-class as most of this is very difficult to explain through text. Our first goal will be to get our base metal texture to a good resolution on the image. We can do this by shrinking the texture down to 50% on both axes, then replicating it three times, moving the 4 instances of the texture to the various corners of the document, then merging the instances together. You should end up with something that looks like this before the merge:
+![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps6.png)
+
+And like this after the merge:
+![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps7.png)
