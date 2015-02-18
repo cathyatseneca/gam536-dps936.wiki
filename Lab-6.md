@@ -92,4 +92,4 @@ Photoshop is an incredibly complex program but we will look at some of the absol
 
 #### Photoshop Interface
 While the interface is modular and can be heavily customized, there are some basics:
-![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps4.png)
+![](https://6a7981a16b5af3f944f526a1043478736601c846.googledrive.com/host/0B9uYZjwhfi-xVFR2d2g5UW9TRms/ps5.png)
