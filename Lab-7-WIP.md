@@ -16,3 +16,16 @@ This is the animation bar. Note the following colorized areas:
 
 ### Animating Properties
 In 3DS Max, animation involves creating a keyframe for the value of a property on a particular frame then creating other keyframes on other frames with different values for the property.
+
+#### Basic Animation Exercise
+Let's practice this with basic properties like position and rotation.
+
+1. Create a sphere and a box somewhere in your scene then enter set key mode. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/2.png)
+2. Move the timeline slider to frame 23 then select both objects. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/3.png)
+3. Add a keyframe for both objects by clicking the key icon in the keyframing tools area. Notice that this visibly creates a keyframe for these objects at the current frame. You could always see the keyframes created for a particular object by selecting that object; the timeline will refresh to show the keyframes set for that object only. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/4.png)
+4. Move the slider to frame 45, move, rotate, and scale the box only, then create a keyframe for the box. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/5.png)
+5. Move the slider to frame 37, move, rotate, and scale the sphere only, then create a keyframe for the sphere. Notice that as you move the slider, the box animates even though it is not the selected object. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/6.png)
+6. We can copy keyframes as well. Select the sphere, hold shift, then drag the keyframe over in frame 23 to frame 45. This should create a copy of that frame in frame 45. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/7.png)
+7. Adjust the current animation segment by opening the animation properties dialog (VCR controls, bottom-right button). ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/8.png) ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/9.png)
+8. Set the start time to 23 and the end time to 45 then hit ok. Notice that the timeline has now changed to only show that segment. Data outside this segment has not been deleted, it is only hidden. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/10.png)
+9. Let's preview our animation by hitting the play button. Notice that 3DS Max now moves the timeline on its own at the rate of however many frames per second that was indicated in the animation properties dialog (by default, 30).
