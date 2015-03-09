@@ -18,6 +18,7 @@
 ### Assignments
 * [[Assignment 1|A-1]]
 * [[Assignment 2|A-2]]
+* [[Assignment 3|A-3]]
 
 ### Note
 * [Subject Notes](https://www.gitbook.com/book/cathyatseneca/3d-modelling-for-programmers)
