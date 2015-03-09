@@ -29,3 +29,15 @@ Let's practice this with basic properties like position and rotation.
 7. Adjust the current animation segment by opening the animation properties dialog (VCR controls, bottom-right button). ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/8.png) ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/9.png)
 8. Set the start time to 23 and the end time to 45 then hit ok. Notice that the timeline has now changed to only show that segment. Data outside this segment has not been deleted, it is only hidden. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/10.png)
 9. Let's preview our animation by hitting the play button. Notice that 3DS Max now moves the timeline on its own at the rate of however many frames per second that was indicated in the animation properties dialog (by default, 30).
+
+### Other Properties Exercise
+We could also animate other properties than transformation.
+
+1. Add a taper modifier to the sphere. Make sure that 3DS Max is no longer auto looping.
+2. Go to frame 23. Click the button that says *Key Filters* and update the key filters so everything is off except modifiers then close the dialog. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/11.png)
+3. Having the sphere selected and on frame 23, click the key icon and notice the colour of the keyframe change to a dark green. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/12.png)
+4. Go to frame 34. Update the taper amount to 10. Click the key icon. Notice that another dark green keyframe is now created here. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/13.png)
+5. Copy the sphere's frame 23 to frame 45. Notice that if you play the animation now, the sphere animates through its taper keys.
+
+### Object Linking/Parenting/Hierarchy
+In class, we will look at the transformation hierarchy. This is crucial to udnerstanding how the skin modifier works which we will look at next class.
