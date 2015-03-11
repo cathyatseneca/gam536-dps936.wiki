@@ -55,3 +55,24 @@ Skinning is how we can connect parts of a mesh to a skeleton. For today's exerci
 2. Create a mesh as you see in the following two pictures:
 ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin2.png) ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin3.png)
 3. Add the skin modifier to the mesh. Click the **Add Bones** button, select all bones in the dialog that comes up, then click the **Select** button in the dialog. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin4.png)
+4. In the skin modifier, now that the bones have been added, we can edit their envelopes. Click the **Edit Envelopes** button. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin5.png)
+
+### Skinning Types
+There are two ways to skin a vertex onto a skeletal system. We will look at these two ways and look at the use cases that these skinning types apply to.
+
+**Note:** You will see me refer to *bones* where we used dummies before. A bone is a generic name for a part of a skeletal system. *Fun fact:* You could create skeletal systems out of almost any type of object in 3DS Max, including meshes, as long as you use attach and link to form a system out of them.
+
+#### Envelopes
+Envelopes are capsule sections surrounding a bone that appear when a bone is selected in edit envelopes mode. They are composed of two capsules:
+
+* Inner capsule
+* Outer capsule
+
+The inner capsule represents the volume where the bone's influence is strongest while the outer capsule represents where the bone's influence is weakest. Vertices caught within the influence volume of a bone are affected by a bone's transformations. If a vertex lies within the intersection of the influences of two or more bones, the weight of each bone on the vertex is a ratio between all of the intersecting bones according to the strength of the influence of each bone based on the position of the vertex within the bones' respective influence volumes.
+
+##### Editing Envelopes
+The components of each envelope could be edited by selecting that part and moving it. For the following, select the relevant bone firstt.
+
+* **Envelope End:** Used to modify the overall length of the envelope. Can be selected by selecting the end of the bone's describing axis. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin6.png)
+* **Inner Capsule End:** Used to modify the size of the inner capsule at a side. Can be selected by picking the inner capsule disk or one of its vertices. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin7.png)
+* **Outer Capsule End:** Similar to inner capsule end but modifies the outer capsule. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin8.png)
