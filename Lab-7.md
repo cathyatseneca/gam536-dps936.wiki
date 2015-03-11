@@ -40,4 +40,17 @@ We could also animate other properties than transformation.
 5. Copy the sphere's frame 23 to frame 45. Notice that if you play the animation now, the sphere animates through its taper keys.
 
 ### Object Linking/Parenting/Hierarchy
-In class, we will look at the transformation hierarchy. This is crucial to udnerstanding how the skin modifier works which we will look at next class.
+In class, we will look at the transformation hierarchy. This is crucial to understanding how the skin modifier works which we will look at next class.
+
+### Skin
+Skinning is how we can connect parts of a mesh to a skeleton. For today's exercise, we will create a simple skeleton made of 5 bones. Let's start with this:
+
+1. Create 5 dummies:
+    * root
+    * left
+    * right
+    * spine1
+    * spine2
+    * Attach them such that root is left, right, and spine1's parent and spine1 is spine2's parent. Position them as you see in the image, use the grid squares to tell you the position of each dummy: ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin1.png)
+2. Create a mesh as you see in the following two pictures:
+![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin2.png) ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin3.png)
