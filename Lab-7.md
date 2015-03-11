@@ -76,3 +76,25 @@ The components of each envelope could be edited by selecting that part and movin
 * **Envelope End:** Used to modify the overall length of the envelope. Can be selected by selecting the end of the bone's describing axis. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin6.png)
 * **Inner Capsule End:** Used to modify the size of the inner capsule at a side. Can be selected by picking the inner capsule disk or one of its vertices. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin7.png)
 * **Outer Capsule End:** Similar to inner capsule end but modifies the outer capsule. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin8.png)
+
+Let's try putting some vertices in the influence between the root and the left bone. Modify the envelopes as follows: ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin9.png) ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin10.png)
+
+Notice how the vertices imbetween are now colored orange when each of those two bones is selected implying that the vertex' influence is partial between the two bones.
+
+Let's try moving the left bone around to see how the influence is reflected: ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin11.png)
+
+Notice how moving the left bone only partially influenced the vertices imbetween while practically completely influencing the vertices closest to the bone. This is great for organic characters. What if we want to force the weight values of vertices?
+
+#### Explicit Bone Weight
+We also have access to the set bone weight tool. Click the **Wrench Icon**; this is the weight tool. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin12.png)
+
+Notice that this tool is currently inactive. We must select vertices in order to activate it. Scroll up in the skin modifier rollout, deselect envelopes and cross-sections then select vertices. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin13.png)
+
+We can continue to show envelopes of bones by selecting the desired bone's name in the bone list. When vertex selection is on, we can select vertices. In this case, I've selected the highlighted vertex by creating a marquee selection around (selection box). Notice that in the bone tool the weights are displayed as 0.5 root and 0.5 left. 
+
+Set it to 1.0 root by selecting root in the weight tool, typing 1.0 in the **set-weight** box and clicking set-weight. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin14.png)
+
+Notice how immediately the vertex falls into total influence of the root. We use the weight tool to control the weights of vertices that don't need to have shared influence across multiple bones. This is very useful for mechanical objects that don't need to *bend*.
+
+### Lab
+For your lab, modify the envelopes of this mesh such that moving the bones around smoothly deforms the mesh between each of the bones. You should be able to get deformations that look like the following: ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin15.png) ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin16.png)
