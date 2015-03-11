@@ -54,3 +54,4 @@ Skinning is how we can connect parts of a mesh to a skeleton. For today's exerci
     * Attach them such that root is left, right, and spine1's parent and spine1 is spine2's parent. Position them as you see in the image, use the grid squares to tell you the position of each dummy: ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin1.png)
 2. Create a mesh as you see in the following two pictures:
 ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin2.png) ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin3.png)
+3. Add the skin modifier to the mesh. Click the **Add Bones** button, select all bones in the dialog that comes up, then click the **Select** button in the dialog. ![](https://googledrive.com/host/0B9uYZjwhfi-xX2hpR05SM2hjMjQ/skin4.png)
