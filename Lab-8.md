@@ -26,7 +26,7 @@ b = 3
 a/b
 ```
 
-**Question 1: does integer division behave the same as it does in C/C++?**
-**Question 2: do variables have an explicit non-changing type?**
+    **Question 1: does integer division behave the same as it does in C/C++?**
+    **Question 2: do variables have an explicit non-changing type?**
 
 
