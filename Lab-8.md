@@ -28,4 +28,26 @@ a/b
     Question 1: does integer division behave the same as it does in C/C++?
     Question 2: do variables have an explicit non-changing type?
 
+### Turn on MacroRecorder
+
+Please turn on your macro recorder and then in your ui, draw a cone
+   
+    Question 3: What do you see in your macro recorder when you do this?
+
+what you see is the maxscript command (sort of) for creation of a cone.  You can use it in your code.  Try typing in the command in the listener with a position different from where you drew the first and see what happens.
+
+### 
+
+### Write the following functions:
+
+Write a function called generateGrass that will take the following parameters:
+* length - size of the grassy field along x axis
+* width - size of the grassy field along y axis
+* centre - a vector that provides the centre of the grass the field, default it to [0,0,0]
+* numBlades - a number representing how many blades of grass to draw
+* maxBendAngle - a number representing the maximum angle of bend a blade of grass
+* minHeight - minimum height for a blade of grass
+* maxHeight - maximum height for a blade of grass
+
+Your function will generate in the scene, a field of grass (made of 5 sided cones with 4 height segments each).  Each blade of grass can be bent for to a random angle between -maxBendAngle and +maxBendAngle and with a height that is random between minHeight and maxHeight.  Each blade of grass is randomly positioned on a area at the height position specified by the z component of centre.  This area is of size length along the x axis and width along the y axis.  It is positioned so that centre is the in the centre of the area.  There are a total of numBlades of grass
 
