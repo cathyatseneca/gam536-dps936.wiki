@@ -8,8 +8,7 @@ For questions, please put answers in a comment at the top of the file.  Please c
 ## Set up your dev environment
 You can use either the built in code editor, sublime or notepad++ to edit your source code.  Pretty much any of them will do.  What you use is entirely up to you.  There are plugins available for both notepad++ and sublime.
 
-
-##
+## Exploring maxscript through the listener
 
 Open up the max listener
 
@@ -26,7 +25,7 @@ b = 3
 a/b
 ```
 
-    **Question 1: does integer division behave the same as it does in C/C++?**
-    **Question 2: do variables have an explicit non-changing type?**
+    Question 1: does integer division behave the same as it does in C/C++?
+    Question 2: do variables have an explicit non-changing type?
 
 
