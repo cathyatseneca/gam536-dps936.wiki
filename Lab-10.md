@@ -35,3 +35,13 @@ fn substitute codeString
 ```
 This function takes a string and applies the production rules to it's current contents.  For example if the codeString was "A", this function would change it to "B-A-B".  If the codeString was "B-A-B", it would change it to:
 "A+B+A-B-A-B-A+B+A"
+
+```
+generate codeString numGenerations
+```
+This function applies the substitution rules numGeneration times to codeString
+
+
+By writing and calling these 3 functions, your program will be able to produce the following patterns with your cones:
+
+![](http://upload.wikimedia.org/wikipedia/commons/2/23/Serpinski_Lsystem.svg)
