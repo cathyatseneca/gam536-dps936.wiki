@@ -23,11 +23,15 @@ the variables and constants are the allowed symbols in the string. Write the fol
 ```
 fn draw codeString
 ```
-The turtle (think of it like an invisible cursor) begins its life at the origin facing up.  This function draws a series of cones one after the other as described by the code string.  A and B both draws a cone in the heading of the turtle and repositions the turtle at the tip of the cone after it is drawn.  + turns the turtle 60 degrees to left.  - turns the turtle 60 degrees to the right.
+The turtle (think of it like an invisible cursor) begins its life at the origin facing positive x (to the right of screen).  This function draws a series of cones one after the other as described by the code string.  A and B both draws a cone in the heading of the turtle and repositions the turtle at the tip of the cone after it is drawn.  + turns the turtle 60 degrees to left.  - turns the turtle 60 degrees to the right.
 
 Test the turtle using the string: "A+B+A-B-A-B-A+B+A"
 
-You should see:
+You should see your cones arranged in this pattern when viewed through the front:
 ![](http://scs.senecac.on.ca/~catherine.leung/loop.png)
 
-
+```
+fn substitute codeString
+```
+This function takes a string and applies the production rules to it's current contents.  For example if the codeString was "A", this function would change it to "B-A-B".  If the codeString was "B-A-B", it would change it to:
+"A+B+A-B-A-B-A+B+A"
