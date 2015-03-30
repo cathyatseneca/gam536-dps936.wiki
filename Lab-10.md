@@ -1,6 +1,4 @@
-In this lab we will explore 2 things:
-* L-Systems
-* Simple UI's in 3DS Max
+In this lab we will explore how to create L-Systems
 
 ## L-Systems
 
@@ -45,3 +43,4 @@ This function applies the substitution rules numGeneration times to codeString
 By writing and calling these 3 functions, your program will be able to produce the following patterns with your cones:
 
 ![](http://upload.wikimedia.org/wikipedia/commons/2/23/Serpinski_Lsystem.svg)
+
