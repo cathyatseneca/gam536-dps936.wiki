@@ -12,6 +12,7 @@
 * [[Lab 8|Lab-8]]
 * [[Lab 9|Lab-9]]
 * [[Lab 10| Lab-10]]
+* [[Lab 11| Lab-11]]
 
 
 ### Exercises
