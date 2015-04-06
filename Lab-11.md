@@ -1,4 +1,6 @@
-In this lab you will create UI dialogs for the grass generation function in lab 8.  You are allowed to add extra parameters to the functions to allow for more UI options (the original ones have to be there).  
+In this lab you will create UI dialogs for the grass generation function in lab 8.  You are allowed to add extra parameters to the functions to allow for more UI options (the original ones have to be there). 
+
+Reference link: http://docs.autodesk.com/3DSMAX/16/ENU/MAXScript-Help/files/GUID-E421933F-958E-42FD-80A1-D66F2A2C0A06.htm 
 
 The grass generation function currently accepts the following:
 
