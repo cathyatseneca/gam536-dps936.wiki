@@ -45,7 +45,7 @@ Let's look at other useful modifiers:
 **MeshSmooth (smoothes out a mesh by adding more polygons. Number of iterations controls smoothness):**
 ![](https://3c15c3c2b6d2a802d8e29f31328bea4f8c31ae55.googledrive.com/host/0B9uYZjwhfi-xcVZvRHNiRF9jZVE/14.PNG)
 
-**Optimize (Roughly removes detail. Can be controlled through parameters. Tends to produce ugly results):**
+**Optimize (Roughly removes detail. Can be controlled through parameters. Tends to produce ugly results. DO NOT USE OPTIMIZE IN THIS CLASS):**
 ![](https://3c15c3c2b6d2a802d8e29f31328bea4f8c31ae55.googledrive.com/host/0B9uYZjwhfi-xcVZvRHNiRF9jZVE/15.PNG)
 
 **Taper (Linearly makes one side larger and the other smaller based on some parameters):**
