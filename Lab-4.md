@@ -9,5 +9,6 @@ For convenience, this is a 3DS Max 2013 file: [Lab4_2013.max](https://e6f97e63c0
     * Removing any invisible faces
     * Ensuring that the overall shape is preserved while removing *unnecessary* detail
     * Fixing triangulation errors, if any
+* **ENSURE THAT YOU DO NOT USE OPTIMIZE MODIFIER FOR THIS LAB**
 
 Once the criteria above has been met, all objects must be attached into a single object.
